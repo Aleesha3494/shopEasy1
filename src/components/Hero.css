@@ -1,0 +1,19 @@
+.hero{
+    min-height: 400px;
+    display:flex;
+    justify-content: center;
+    background-color: #ddd;
+}
+.hero-content{
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+.hero-content h1{
+    font-size: 46px;
+    margin-bottom: 15px;
+
+}
+.hero-content p{
+    font-size: 20px;
+    margin-bottom: 20px;
+}

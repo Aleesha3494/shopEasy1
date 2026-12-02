@@ -1,0 +1,28 @@
+header{
+    background-color: #222;
+    color:white;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    position: sticky;
+    top:0;
+}
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.navbar a{
+    color: #ffcc00;
+}
+.cart{
+    background-color: #ff9900;
+    padding:8px 15px;
+    border-radius: 5px;
+}
+
